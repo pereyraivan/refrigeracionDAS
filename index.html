@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Refrigeración Automotriz D.A.S</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Raleway:wght@400;600&display=swap');
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Raleway', sans-serif;
+      background: linear-gradient(to bottom, #00308F, #0074e4);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 15px;
+    }
+    
+    .promo-container {
+      width: 100%;
+      max-width: 1000px;
+      background: rgba(0, 0, 30, 0.85);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+    
+    .header {
+      background: #ff7700;
+      padding: 20px;
+      text-align: center;
+    }
+    
+    .header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.8rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    
+    .header h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.4rem;
+      margin-top: 10px;
+    }
+    
+    .logo {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: #ff7700;
+      text-align: center;
+      margin: 20px 0;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+    
+    .content {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    
+    .services {
+      grid-column: 1 / -1;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    
+    .services h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #ff7700;
+    }
+    
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+    
+    .service-item {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    
+    .service-item:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.15);
+    }
+    
+    .service-icon {
+      font-size: 2rem;
+      color: #ff7700;
+      margin-bottom: 10px;
+    }
+    
+    .service-item h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+    
+    .service-item p {
+      font-size: 0.9rem;
+    }
+    
+    .contact-section {
+      background: rgba(0, 0, 40, 0.9);
+      padding: 25px;
+      text-align: center;
+      grid-column: 1 / -1;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+    
+    .contact-section h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #ff7700;
+    }
+    
+    .phone {
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin: 15px 0;
+      color: #ff7700;
+      text-decoration: none;
+      display: inline-block;
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      transition: all 0.3s ease;
+    }
+    
+    .phone:hover {
+      background: #ff7700;
+      color: #000;
+      transform: scale(1.05);
+    }
+    
+    .whatsapp {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px;
+      transition: all 0.3s ease;
+      font-size: 1rem;
+    }
+    
+    .whatsapp:hover {
+      background: #128C7E;
+      transform: scale(1.05);
+    }
+    
+    /* 📱 Ajustes para móviles */
+    @media (max-width: 768px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+      
+      .header h1 {
+        font-size: 2rem;
+      }
+      
+      .header h2 {
+        font-size: 1.1rem;
+      }
+      
+      .logo {
+        font-size: 2rem;
+      }
+      
+      .phone {
+        font-size: 1.4rem;
+        padding: 8px 15px;
+      }
+      
+      .service-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="promo-container">
+    <div class="header">
+      <h1>Refrigeración Automotriz</h1>
+      <h2>Servicio profesional para tu vehículo</h2>
+    </div>
+    
+    <div class="logo">D.A.S</div>
+    
+    <div class="content">
+      <div class="services">
+        <h3>Nuestros Servicios</h3>
+        <div class="service-grid">
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h4>Mantenimiento Service</h4>
+            <p>Mantenimiento completo del sistema de refrigeración de tu vehículo</p>
+          </div>
+          
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-wrench"></i>
+            </div>
+            <h4>Reparaciones</h4>
+            <p>Reparaciones especializadas en todo tipo de sistemas de refrigeración</p>
+          </div>
+          
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-filter"></i>
+            </div>
+            <h4>Cambio de Filtros</h4>
+            <p>Reemplazo de filtros para óptimo funcionamiento del sistema</p>
+          </div>
+          
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-oil-can"></i>
+            </div>
+            <h4>Cambio de Aceite</h4>
+            <p>Aceite especializado para compresores de aire acondicionado</p>
+          </div>
+          
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h4>Compresores y Válvulas</h4>
+            <p>Reparación y cambio de compresores y válvulas de expansión</p>
+          </div>
+          
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-fan"></i>
+            </div>
+            <h4>Condensadores y Bobinas</h4>
+            <p>Limpieza, reparación y cambio de condensadores y bobinas</p>
+          </div>
+          
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-tint"></i>
+            </div>
+            <h4>Recarga de Gas</h4>
+            <p>Recarga de gas refrigerante con equipos de última generación</p>
+          </div>
+          
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <h4>Diagnóstico Profesional</h4>
+            <p>Diagnóstico computarizado para detectar fallas en el sistema</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-section">
+        <h3>Contactanos ahora</h3>
+        <p>Servicio profesional y garantizado para todos los modelos de vehículos</p>
+        
+        <a href="tel:3813199325" class="phone">
+          <i class="fas fa-phone"></i> 381 319-9325
+        </a>
+        
+        <div>
+          <a href="https://wa.me/543813199325" class="whatsapp">
+            <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
